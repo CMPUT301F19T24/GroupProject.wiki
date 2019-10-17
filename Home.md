@@ -1,27 +1,20 @@
 Backlog
 -------
 
-| ID  | Name | Points \(Hours\) | Acceptance Criteria        
-|:---:|:---:|:---:|:---|
-| X | TBD | X | (\_) TBD1    (\_) TBD2  |
-
-| X | As the developer I can access the project | X | (\_) Project buildables are uploaded to git <br> (\_) Able to build successfully after initial pull <br> (\_) gitIgnore includes all non essentials |
-| X | As the app I have a stubbed out the Mood object | X | (\_) Has name attribute <br> (\_) Has color attribute <br> (\_) Has getter functions <br> (\_) Has image attribute |
-| X | As the app I have a stubbed out the MoodEvent object | X | (\_) Has Mood attribute <br> (\_) Has timestamp attribute <br> (\_) Has social situation attribute <br> (\_) Has reason attribute <br> (\_) Has image <br> (\_) Has location coordinates <br> (\_) Has owner attribute <br> (\_) Has setter functions <br> (\_) Has getter functions <br> (\_) Is sortable by timestamp |
-| X | As the app I have a stubbed out the User object | X | (\_) Has name attribute <br> (\_) Has list of moodevents owned by the user <br> (\_) Has a map of other user's relationship with the current user. (Use enum to indicate current status <br> (\_) Has setter functions <br> (\_) Is sortable by username <br>  
-| X | As the app, I have the XML files needed to support the front end | X | (\_) All xml files needed to support desire GUI has been created <br> (\_) All IO fields have a descriptive id-name |
-| X | As the developer I have written the Mood unit tests | X | (\_) Unit tests for getters and setters are written. (Passing tests are not a requirement for completion of this story) |
-| X | As the developer I can access the Firestore servers | X | (\_) Remote has been configured with the needed collections <br> (\_) Dev environments are able to access and modify the remote|
-| X | As the developer I have written the User unit tests | X | (\_) Unit tests for getters and setters are written. (Passing tests are not a requirement for completion of this story) |
-| X | As the app I have a stubbed out the FirestoreHandler object | X | (\_) Mechanism needed to adapt between backend and remote has been confirmed <br> (\_) Interface between backend has been determined <br> (\_) Interface between front end has been determined <br> (\_) |
-| X | As the app I have an working/implemented Mood object | X | (\_) All attributes are supported <br> (\_) All unit tests are passing <br> |
-| X | As the app I have an working/implemented MoodEvent object | X | (\_) All attributes are supported <br> (\_) All unit tests are passing <br> |
-| X | As the app I have an working/implemented User object | X | (\_) All attributes are supported <br> (\_) All unit tests are passing <br> |
-| X | As the app I have an working/implemented FireStoreAdapterobject | X | (\_) Is able to pull and push to the remote <br> (\_) Is able to notify front and back end upon change on the remote <br> (\_)  Is able to notify remote of changes upon being notified by the front or back end |
-| X | As the developer I have written the FireStoreHandler unit tests | X | (\_) Tests are written, and passing with stubbed out interfaces <br> |
-| X | As the user I have a unique username | X | (\_) Users accounts are persistent <br> (\_) The username is unique amongst all users |
-| X | As the user I am able to view my MoodEvent | X | (\_) Front end displays the list of eligible mood events <br> (\_) Front end is able to sort the list be /<.../><br> |
-| X | As the user I am able to add a MoodEvent | X | (\_) Backend is notified, and handles changes accordingly <br> (\_) Frontend is notified, and handles changes accordingly <br> (\_) Remote is notified, and handles changes accordingly <br> |
+| ID | Points <br> \(Hours\) | Name | Acceptance Criteria        
+|:---:|:---:|:---:|:---
+| X | X | Project Setup | (\_) As a developer, I can pull and push to the git repo <br> (\_) As a developer, I can build the project after a fresh pull |
+| X | X | Mood Object | (\_) As a Mood, I have a name <br> (\_) As a Mood, I have a color <br> (\_) As a Mood, I have an image <br> (\_) As a Mood, I can set my variables' values <br> (\_) As a Mood, I can provide my variables' value <br> | 
+| X | X | MoodEvent Object | (\_) As a MoodEvent, I have a Mood <br> (\_) As a MoodEvent, I have a timestamp <br> (\_) As a MoodEvent, I have a description<br> (\_) As a MoodEvent, I have a an associated image <br> (\_) As a MoodEvent, I have a geo-coordinate <br> (\_) As a MoodEvent, I have a have an associated owner <br> (\_) As a MoodEvent, I can set my variables' values <br> (\_) As a MoodEvent, I can provide my variables' value <br> | 
+| X | X | User Object | (\_) As a User, I have a username<br> (\_) As a User, I can set my variables' values <br> (\_) As a User, I can provide my variables' value <br> | 
+| X | X | XML Files (Stub) | (\_) As the app, I have the files needed to render the GUI <br> (\_) As the XML file, all of my variables' names are verbose and unique <br> | 
+| X | X | Unit Tests - Mood Object | (\_) As the Product Owner, I have tests verifying the Mood Object's correctness |
+| X | X | Unit Tests - MoodEvent Object | (\_) As the Product Owner, I have tests verifying the MoodEvent Object's correctness |
+| X | X | Unit Tests - User Object | (\_) As the Product Owner, I have tests verifying the User Object's correctness |
+| X | X | Firestore Setup | (\_) As a developer, I am able to push and pull from the remote from my dev enviroment|
+| X | X | FirestoreHandler Object | (\_) As the FirestoreHandler, I receive real-time updates to changes on the server <br> (\_) As the front end, I am notified upon changes on the server <br> (\_) As the back end, I am notified upon changes on the server <br> (\_) As the server, I am notified of changes from the client <br> (\_) As the server, I can handle multiple clients simultaneously | 
+| X | X | Displaying MoodEvents | (\_) As a user, I can view all MoodEvents that I have permission to see <br> (\_) As a user, I can sort the MoodEvents via timestamp <br> (\_) As a user, I can filter the MoodEvent by Mood <br> (\_) As a user, I can filter the MoodEvents by owner |
+| X | X | Modifying MoodEvents | (\_) As a user, I can add a new MoodEvent <br> (\_) As a user, I can edit my MoodEvents <br> (\_) As a user, I can delete my MoodEvents |
 | X | As the user I am able to edit a MoodEvent | X | (\_) Backend is notified, and handles changes accordingly <br> (\_) Frontend is notified, and handles changes accordingly <br> (\_) Remote is notified, and handles changes accordingly <br> |
 | X | As the user I am able to delete a MoodEvent | X | (\_) Backend is notified, and handles changes accordingly <br> (\_) Frontend is notified, and handles changes accordingly <br> (\_) Remote is notified, and handles changes accordingly <br> |
 | X | As the user I am able to see the MoodEvents on a map | X | (\_) All eligible mood events are displayed <br> (\_) User is able to click to see details |
