@@ -3,7 +3,7 @@ Backlog
 
 | ID  | Name | Points \(Hours\) | Acceptance Criteria        
 |:---:|:---:|:---:|:---|
-| X | TBD | X | (\_) TBD1  (\_) TBD2  |
+| X | TBD | X | (\_) TBD1    (\_) TBD2  |
 
 | X | As the developer I can access the project | X | (\_) Project buildables are uploaded to git <br> (\_) Able to build successfully after initial pull <br> (\_) gitIgnore includes all non essentials |
 | X | As the app I have a stubbed out the Mood object | X | (\_) Has name attribute <br> (\_) Has color attribute <br> (\_) Has getter functions <br> (\_) Has image attribute |
