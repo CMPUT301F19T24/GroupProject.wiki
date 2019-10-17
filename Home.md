@@ -24,7 +24,7 @@ Backlog
 | X | As the user I am able to delete a MoodEvent | X | (\_) Backend is notified, and handles changes accordingly <br> (\_) Frontend is notified, and handles changes accordingly <br> (\_) Remote is notified, and handles changes accordingly <br> |
 | X | As the user I am able to see the MoodEvents on a map | X | (\_) All eligible mood events are displayed <br> (\_) User is able to click to see details |
 | X | As the user I am able to edit a MoodEvent from the map view | X | (\_) Backend is notified, and handles changes accordingly <br> (\_) Frontend is notified, and handles changes accordingly <br> (\_) Remote is notified, and handles changes accordingly <br> |
-| X | As the user I am able to delete a MoodEvent from the map view | X | (\_) Backend is notified, and handles changes accordingly <br> (\_) Frontend is notified, and handles changes accordingly <br> (\_) Remote is notified, and handles changes accordingly <br> |
+| X | As the user I am able to view a MoodEvent from the map view | X | (\_) Functionality is implemented <br> |
 
 Pending Backlog
 ---------------
