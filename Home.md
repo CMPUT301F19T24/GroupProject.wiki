@@ -17,12 +17,14 @@ Backlog
 | X | As the app I have an working/implemented User object | X | (\_) All attributes are supported <br> (\_) All unit tests are passing <br> |
 | X | As the app I have an working/implemented FireStoreAdapterobject | X | (\_) Is able to pull and push to the remote <br> (\_) Is able to notify front and back end upon change on the remote <br> (\_)  Is able to notify remote of changes upon being notified by the front or back end |
 | X | As the developer I have written the FireStoreHandler unit tests | X | (\_) Tests are written, and passing with stubbed out interfaces <br> |
+| X | As the user I have a unique username | X | (\_) Users accounts are persistent <br> (\_) The username is unique amongst all users |
 | X | As the user I am able to view my MoodEvent | X | (\_) Front end displays the list of eligible mood events <br> (\_) Front end is able to sort the list be /<.../><br> |
 | X | As the user I am able to add a MoodEvent | X | (\_) Backend is notified, and handles changes accordingly <br> (\_) Frontend is notified, and handles changes accordingly <br> (\_) Remote is notified, and handles changes accordingly <br> |
 | X | As the user I am able to edit a MoodEvent | X | (\_) Backend is notified, and handles changes accordingly <br> (\_) Frontend is notified, and handles changes accordingly <br> (\_) Remote is notified, and handles changes accordingly <br> |
 | X | As the user I am able to delete a MoodEvent | X | (\_) Backend is notified, and handles changes accordingly <br> (\_) Frontend is notified, and handles changes accordingly <br> (\_) Remote is notified, and handles changes accordingly <br> |
-| X | As the user I am able to delete a view the moodevent on a map | X | (\_) All eligible mood events are displayed <br> (\_) User is able to click to see details |
-
+| X | As the user I am able to see the MoodEvents on a map | X | (\_) All eligible mood events are displayed <br> (\_) User is able to click to see details |
+| X | As the user I am able to edit a MoodEvent from the map view | X | (\_) Backend is notified, and handles changes accordingly <br> (\_) Frontend is notified, and handles changes accordingly <br> (\_) Remote is notified, and handles changes accordingly <br> |
+| X | As the user I am able to delete a MoodEvent from the map view | X | (\_) Backend is notified, and handles changes accordingly <br> (\_) Frontend is notified, and handles changes accordingly <br> (\_) Remote is notified, and handles changes accordingly <br> |
 
 Pending Backlog
 ---------------
