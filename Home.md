@@ -3,6 +3,8 @@ Backlog
 
 | ID  | Name | Points \(Hours\) | Acceptance Criteria        
 |:---:|:---:|:---:|:---|
+| X | TBD | X | (\_) TBD1  (\_) TBD2  |
+
 | X | As the developer I can access the project | X | (\_) Project buildables are uploaded to git <br> (\_) Able to build successfully after initial pull <br> (\_) gitIgnore includes all non essentials |
 | X | As the app I have a stubbed out the Mood object | X | (\_) Has name attribute <br> (\_) Has color attribute <br> (\_) Has getter functions <br> (\_) Has image attribute |
 | X | As the app I have a stubbed out the MoodEvent object | X | (\_) Has Mood attribute <br> (\_) Has timestamp attribute <br> (\_) Has social situation attribute <br> (\_) Has reason attribute <br> (\_) Has image <br> (\_) Has location coordinates <br> (\_) Has owner attribute <br> (\_) Has setter functions <br> (\_) Has getter functions <br> (\_) Is sortable by timestamp |
@@ -23,8 +25,10 @@ Backlog
 | X | As the user I am able to edit a MoodEvent | X | (\_) Backend is notified, and handles changes accordingly <br> (\_) Frontend is notified, and handles changes accordingly <br> (\_) Remote is notified, and handles changes accordingly <br> |
 | X | As the user I am able to delete a MoodEvent | X | (\_) Backend is notified, and handles changes accordingly <br> (\_) Frontend is notified, and handles changes accordingly <br> (\_) Remote is notified, and handles changes accordingly <br> |
 | X | As the user I am able to see the MoodEvents on a map | X | (\_) All eligible mood events are displayed <br> (\_) User is able to click to see details |
-| X | As the user I am able to edit a MoodEvent from the map view | X | (\_) Backend is notified, and handles changes accordingly <br> (\_) Frontend is notified, and handles changes accordingly <br> (\_) Remote is notified, and handles changes accordingly <br> |
-| X | As the user I am able to view a MoodEvent from the map view | X | (\_) Functionality is implemented <br> |
+| X | As the user I am able to view a MoodEvent's details from the map view | X | (\_) Functionality is implemented <br> |
+| X | As a user I can request to follow another user | X | (\_) Functionality is implemented <br> |
+| X | As a user I can respond to a follow request from another user | X | (\_) Able to accept <br> (\_) Able to decline |
+| X | As a user I can view those whom I am following | X | (\_) Functionality is implemented <br> |
 
 Pending Backlog
 ---------------
