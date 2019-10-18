@@ -41,16 +41,13 @@ Map:
   A diagrammatic representation of an area of land or sea showing physical features, cities, roads, etc.
 
 Optional reason:
-  
+  The reason why the participant feels some sort of way.
 
 Optional social situation:
-  
+  The situation the participant is in.
 
 Participant:
   A person who takes part in our app.
-
-Photograph:
-  A picture made using a camera.
 
 Profile:
   An outline of something and a description of the participant.
@@ -59,4 +56,7 @@ Profilephotograph:
   The image that represents an account in all its interactions across our app.
 
 Textual explanation:
-  Anything textual has to do with writing
+  Anything textual has to do with writing, explaining the entry.
+
+UserID:
+  The id of the specific user.
