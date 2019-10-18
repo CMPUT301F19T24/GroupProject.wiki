@@ -13,12 +13,13 @@ Backlog
 | X | 4 | Unit Tests - User Object | (\_) As the Product Owner, I have tests verifying the User Object's correctness |
 | X | 12 | Firestore Setup | (\_) As a developer, I am able to push and pull from the remote from my dev enviroment |
 | X | 24 | FirestoreHandler Object | (\_) As the FirestoreHandler, I receive real-time updates to changes on the server <br> (\_) As the front end, I am notified upon changes on the server <br> (\_) As the back end, I am notified upon changes on the server <br> (\_) As the server, I am notified of changes from the client <br> (\_) As the server, I can handle multiple clients simultaneously | 
+| X | 4 | Unit Tests - FirestoreHandler Object | (\_) As the Product Owner, I have tests verifying the FirestoreHandler Object's correctness <br> (\_) As the FirestoreHandler, I can send and receive updates to changes in MoodEvents from either side |
 | X | 4 | User Account | (\_) As a user, I can create a new account <br> (\_) As a user, my username is unique|
 | X | 4 | Displaying MoodEvents | (\_) As a user, I can view all MoodEvents that I have permission to see <br> (\_) As a user, I can sort the MoodEvents via timestamp <br> (\_) As a user, I can filter the MoodEvent by Mood <br> (\_) As a user, I can filter the MoodEvents by owner |
 | X | 8 | Modifying MoodEvents | (\_) As a user, I can add a new MoodEvent <br> (\_) As a user, I can edit my MoodEvents <br> (\_) As a user, I can delete my MoodEvents |
 | X | 12 | Displaying MoodEvents on a Map | (\_) As a user, I can view all MoodEvents that I have permission to see <br> (\_) As a user, I can view the details of a MoodEvent by clicking on it. <br> (\_) As a user, I can filter the MoodEvents shown on the map by Mood <br> (\_) As a user, I can filter the MoodEvents shown on the map by User <br> |
 | X | 16 | Following other users | (\_) As a user, I can accept requests from other users <br> (\_) As a user, I can decline requests from other users <br> (\_) As a user, I can request to follow another user <br> (\_) As a user, I am notified when an another user responds to my requests <br> (\_) As a user, I can see my pending requests <br> (\_) As a user, I can see requests that are waiting on my response <br> (\_) As a user, I can see the list of people who are following me <br> (\_) As a user, I can see the list of people I am following <br> (\_) As a user I am notified of any new MoodEvent from other users whom I am following |
-
+| X | 8 | Unit Tests - Following System | (\_) As the Product Owner, I have tests verifying the the following system functions as intended <br> |
 
 Pending Backlog
 ---------------
