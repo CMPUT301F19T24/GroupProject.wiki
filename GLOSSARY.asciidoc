@@ -1,0 +1,62 @@
+Welcome to the Glossary. 
+Below you will find the definition of terms relating to our project.
+
+Chronological order:
+  Arranging in the order it happened.
+
+Current Date:
+  The date as of now.
+
+Current location:
+  The location at the moment.
+
+Current Time:
+  The time as of now.
+
+Emoticons:
+  Pictorial representation of a facial expression using characters.
+
+Emotional state:
+  The state of a person's emotions, especially with regard to pleasure or dejection.
+
+Filter:
+  To differentiate between fields and displaying certain lists with respect to user's choice.
+
+FireStore:
+  A fast, fully managed, serverless, cloud-native NoSQL document database that simplifies storing, syncing, and querying data for your mobile, web, and IoT apps at global scale.
+
+FollowerID:
+  The id of the specific follower.
+
+FollowingID:
+  The id of the following of the participant.
+
+Followrequest:
+  The request that is requested bby the follower.
+
+Mood:
+  The emotions the participant is feeling.
+
+Map:
+  A diagrammatic representation of an area of land or sea showing physical features, cities, roads, etc.
+
+Optional reason:
+  
+
+Optional social situation:
+  
+
+Participant:
+  A person who takes part in our app.
+
+Photograph:
+  A picture made using a camera.
+
+Profile:
+  An outline of something and a description of the participant.
+
+Profilephotograph:
+  The image that represents an account in all its interactions across our app.
+
+Textual explanation:
+  Anything textual has to do with writing
