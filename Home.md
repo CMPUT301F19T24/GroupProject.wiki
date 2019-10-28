@@ -9,7 +9,7 @@ Backlog
 | 2 | User Object | Low | (\_) As a User, I have a username<br> (\_) As a User, I can set my variables' values <br> (\_) As a User, I can provide my variables' value <br> | 
 | 16 | XML Files (Stub) | Low | (\_) As the app, I have the files needed to render the GUI <br> (\_) As the XML file, all of my variables' names are verbose and unique <br> | 
 | 1 | Unit Tests - Mood Object | Low | (\_) As the Product Owner, I have tests verifying the Mood Object's correctness |
-| X | 2 | Unit Tests - MoodEvent Object | Low | (\_) As the Product Owner, I have tests verifying the MoodEvent Object's correctness |
+| 2 | Unit Tests - MoodEvent Object | Low | (\_) As the Product Owner, I have tests verifying the MoodEvent Object's correctness |
 | 4 | Unit Tests - User Object | Low | (\_) As the Product Owner, I have tests verifying the User Object's correctness |
 | 12 | Firestore Setup | Medium| (\_) As a developer, I am able to push and pull from the remote from my dev enviroment |
 | 24 | FirestoreHandler Object | Medium | (\_) As the FirestoreHandler, I receive real-time updates to changes on the server <br> (\_) As the front end, I am notified upon changes on the server <br> (\_) As the back end, I am notified upon changes on the server <br> (\_) As the server, I am notified of changes from the client <br> (\_) As the server, I can handle multiple clients simultaneously | 
