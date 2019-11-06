@@ -44,3 +44,8 @@ Attendance + Notes
 | 22-10-19 | Everyone | Donald - Attended meeting to size backlog, started git setup, and stubbing out classes <br> Riona - Refining GUI mockup. UI investigation <br> Vivek - Working on UML with Andrew + attend meeting to prioritize backlog + refinement <br> Andrew - Working on UML with Vivek+ attend meeting to prioritize backlog + refinement <br> Mustafa - Glossary + UML investigation |
 
 | 29-10-19 | Everyone | Donald - Created the mood history XML as well as some of the functionality (sorting algorithm) <br> Riona - Created XML for login and mainscreen and registration screen, also updated wiki <br> Vivek - Started working on the follower and following (not completed, work in progress) <br> Andrew - Looked over code, made notes of fixes that could be done <br> Mustafa - Did XML files for creating a mood event to a user, as well as some of the functionality for directing to new activities when certain parts of the add mood event are selected |
+| 29-11-05 | Everyone except Riona|
+Donald - Stubbing out Firestore handler - prepopulate adapter to remote with test data. Parsing function for Firebase data, Search and filter for mood types in mood history. Unit test for FSH and other objects. 
+Vivek - Firestore remote initialized, tabbed list.
+Mustafa - Fully implemented adding mood/date/time part. Toggle button for location on/off. Tests for XML
+Andrew - Get/Check permission for GPS. Added map. 
