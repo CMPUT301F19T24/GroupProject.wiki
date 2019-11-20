@@ -64,4 +64,4 @@ UserID:
   The id of the specific user.
 
 ## Information Sources
-None so far
+Firebase Authentication Documentation: https://firebase.google.com/docs/auth/android/password-auth
