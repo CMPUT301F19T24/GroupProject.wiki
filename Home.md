@@ -16,9 +16,8 @@ Backlog
 | User Account | 4 | Low | (\X) As a user, I can create a new account <br> (\X) As a user, my username is unique|
 | Displaying MoodEvents | 4 | Low | (\X) As a user, I can view all MoodEvents that I have permission to see <br> (\X) As a user, I can sort the MoodEvents via timestamp <br> (\X) As a user, I can filter the MoodEvent by Mood <br> (\X) As a user, I can filter the MoodEvents by owner |
 | Modifying MoodEvents | 8 | Low | (\X) As a user, I can add a new MoodEvent <br> (\X) As a user, I can edit my MoodEvents <br> (\X) As a user, I can delete my MoodEvents |
-| Displaying MoodEvents on a Map | 16 | Medium | (\X) As a user, I can view all MoodEvents that I have permission to see <br> (\_) As a user, I can view the details of a MoodEvent by clicking on it. <br> (\X) As a user, I can filter the MoodEvents shown on the map by Mood <br> (\X) |
+| Displaying MoodEvents on a Map | 16 | Medium | (\X) As a user, I can view all MoodEvents that I have permission to see <br> (\X) As a user, I can view the details of a MoodEvent by clicking on it. <br> (\X) As a user, I can filter the MoodEvents shown on the map by Mood <br> (\X) |
 | Following other users | 16 | Medium | (\X) As a user, I can accept requests from other users <br> (\X) As a user, I can decline requests from other users <br> (\X) As a user, I can request to follow another user <br> (\X) As a user, I can see my pending requests <br> (\X) As a user, I can see requests that are waiting on my response <br> (\X) As a user, I can see the list of people who are following me <br> (\X) As a user, I can see the list of people I am following |
-| Unit Tests - Following System | 8 | Low | (\_) As the Product Owner, I have tests verifying the the following system functions as intended <br> |
 
 Pending Backlog
 ---------------
