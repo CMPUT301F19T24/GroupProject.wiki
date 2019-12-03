@@ -8,9 +8,7 @@
 | X | Create follower object | 1 | (X) Has field for User A <br> (X) Has field for User B |
 | X | Create user object | 1 | (X) Has field for username <br> (X) Has field for password <br> (X) Has field to confirm password <br> (X) Has error handling for invalid usernames <br> (X) Has error handling for invalid password <br> (X) Has error handling for password not matching password confirm |
 | X | Mood + MoodEvent Testing | 2 | (X) Unit tests have been added for methods. <br> (X) Document methods |
-| X | Permission + User + Follower Testing | 2 | (\_) Unit tests have been added for methods. <br> (\_) Document methods |
-| X | Create FireStoreHandler Object (Stub) | 4 | (\_) Determine which methods are needed <br> (\_) Stub fetch functions for each collection <br> (\_) Stub parse function for filter on user <br> (\_) Stub parse function for filter on mood <br> (\_) Stub function for updating server for each collection <br> (\_) Create containers for all arraylists | 
-| X | FirestoreHandler Testing | 6 | (\_) Unit tests have been added for methods. <br> (\_) Document methods |
+| X | Create FireStoreHandler Object (Stub) | 4 | (X) Determine which methods are needed <br> (X) Stub fetch functions for each collection <br> (X) Stub parse function for filter on user <br> (X) Stub parse function for filter on mood <br> (X) Stub function for updating server for each collection <br> (X) Create containers for all arraylists | 
 | X | Front end mockup | 8 | (X) Create the xml files needed to support the GUI |
 | X | Hook up firestore to project | 16 | (X) Is able to populate local app with remote <br> (X) Is able to upload changes to remote <br> (X) Version conflicts are dealt with accordingly |
 | X | Front End Navigation | 8 | (X) Able to traverse between all desired menus <br> (X) Input fields are handled properly |
