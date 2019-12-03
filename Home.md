@@ -12,7 +12,7 @@ Backlog
 | Unit Tests - MoodEvent Object | 2 | Low | (\X) As the Product Owner, I have tests verifying the MoodEvent Object's correctness |
 | Unit Tests - User Object | 4 | Low | (\X) As the Product Owner, I have tests verifying the User Object's correctness |
 | Firestore Setup | 16 | Medium| (\X) As a developer, I am able to push and pull from the remote from my dev enviroment |
-| FirestoreHandler Object | 32 | Medium | (\X) As the FirestoreHandler, I receive real-time updates to changes on the server <br> (\_) As the front end, I am notified upon changes on the server <br> (\_) As the back end, I am notified upon changes on the server <br> (\_) As the server, I am notified of changes from the client <br> (\_) As the server, I can handle multiple clients simultaneously | 
+| FirestoreHandler Object | 32 | Medium | (\X) As the FirestoreHandler, I receive real-time updates to changes on the server <br> (\X) As the front end, I am notified upon changes on the server <br> (\X) As the back end, I am notified upon changes on the server <br> (\X) As the server, I am notified of changes from the client <br> (\X) As the server, I can handle multiple clients simultaneously | 
 | User Account | 4 | Low | (\X) As a user, I can create a new account <br> (\X) As a user, my username is unique|
 | Displaying MoodEvents | 4 | Low | (\X) As a user, I can view all MoodEvents that I have permission to see <br> (\X) As a user, I can sort the MoodEvents via timestamp <br> (\X) As a user, I can filter the MoodEvent by Mood <br> (\X) As a user, I can filter the MoodEvents by owner |
 | Modifying MoodEvents | 8 | Low | (\X) As a user, I can add a new MoodEvent <br> (\X) As a user, I can edit my MoodEvents <br> (\X) As a user, I can delete my MoodEvents |
